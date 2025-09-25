@@ -1,7 +1,9 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Mohamad Abdelrahman
 ============================================================================================================================================
 
-Data Analyst
+* 📊 Aspiring Data Analyst | 🔍 Problem Solver | 🚀 Lifelong Learner
+
+* I’m transitioning from a background in biology and research into the world of data analytics, where I can merge analytical thinking with business impact. My journey so far has blended athletics, science, and entrepreneurship — giving me a unique perspective on data-driven problem solving.
 ------------
 
 * 🌍  I'm based in Richmond, VA
