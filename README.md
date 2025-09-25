@@ -30,14 +30,14 @@ I’m transitioning from a background in biology and research into the world of 
 
   * Deeper dive into data exploration and visualization techniques
 
-  * Exploring real-world applications of analytics in real estate and business decision-making
+  * Exploring real-world applications of analytics in business decision-making
 
 ### 🎯 Goals
 * Build end-to-end analytics projects that solve real business problems
 
 * Grow expertise in SQL, Python, and data visualization
 
-* Transition into a data analyst role in tech/business while expanding my entrepreneurial ventures
+* Transition into a data analyst role in tech/business 
 
 
 ### Socials
