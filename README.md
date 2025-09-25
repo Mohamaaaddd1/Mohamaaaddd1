@@ -46,6 +46,4 @@ I’m transitioning from a background in biology and research into the world of 
 <a href="https://www.github.com/Mohamaaaddd1" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/github/followers/Mohamaaaddd1?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
 
-<b>Top Repositories</b>
 
-<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
