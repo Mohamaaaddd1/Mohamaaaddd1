@@ -7,7 +7,7 @@ I’m transitioning from a background in biology and research into the world of 
 
 ### 🌍 My Background
 
-* 🎓 B.S. in Biology – built a foundation in scientific research & critical analysis
+* 🎓 B.S. in Biology (Virginia Commonwealth University) – built a foundation in scientific research & critical analysis
 
 * 🏃 Former Division I Track & Field Athlete (VCU) – developed discipline, teamwork, and resilience
 
