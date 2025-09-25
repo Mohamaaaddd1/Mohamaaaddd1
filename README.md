@@ -12,9 +12,9 @@ I’m transitioning from a background in biology and research into the world of 
 * 🏃 Former Division I Track & Field Athlete (VCU) – developed discipline, teamwork, and resilience
 
 * 💼 Entrepreneur – currently building BuyerSide Properties, LLC with a data-driven approach to real estate
-* 
+  
 * 🌍  I'm based in Richmond, VA
-* 
+  
 * ✉️  You can contact me at [mohdy.abdelrahman@gmail.com](mailto:mohdy.abdelrahman@gmail.com)
 ### Skills
 
