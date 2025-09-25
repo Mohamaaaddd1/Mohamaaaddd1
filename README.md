@@ -11,9 +11,9 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 * 👥  I'm looking to collaborate on interesting projects
 * 📈 Current Projects
 
-  * Assignment 1: SQL + Tableau dashboard for sales performance & customer segmentation
+  * SQL + Tableau dashboard for sales performance & customer segmentation
 
-  * Assignment 2: Deeper dive into data exploration and visualization techniques
+  * Deeper dive into data exploration and visualization techniques
 
   * Exploring real-world applications of analytics in real estate and business decision-making
 
