@@ -1,12 +1,20 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Mohamad Abdelrahman
 ============================================================================================================================================
+📊 Aspiring Data Analyst | 🔍 Problem Solver | 🚀 Lifelong Learner
 
-* 📊 Aspiring Data Analyst | 🔍 Problem Solver | 🚀 Lifelong Learner
-
-* I’m transitioning from a background in biology and research into the world of data analytics, where I can merge analytical thinking with business impact. My journey so far has blended athletics, science, and entrepreneurship — giving me a unique perspective on data-driven problem solving.
+I’m transitioning from a background in biology and research into the world of data analytics, where I can merge analytical thinking with business impact. My journey so far has blended athletics, science, and entrepreneurship — giving me a unique perspective on data-driven problem solving.
 ------------
 
+### 🌍 My Background
+
+* 🎓 B.S. in Biology – built a foundation in scientific research & critical analysis
+
+* 🏃 Former Division I Track & Field Athlete (VCU) – developed discipline, teamwork, and resilience
+
+* 💼 Entrepreneur – currently building BuyerSide Properties, LLC with a data-driven approach to real estate
+* 
 * 🌍  I'm based in Richmond, VA
+* 
 * ✉️  You can contact me at [mohdy.abdelrahman@gmail.com](mailto:mohdy.abdelrahman@gmail.com)
 ### Skills
 
@@ -24,6 +32,12 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
   * Exploring real-world applications of analytics in real estate and business decision-making
 
+### 🎯 Goals
+* Build end-to-end analytics projects that solve real business problems
+
+* Grow expertise in SQL, Python, and data visualization
+
+* Transition into a data analyst role in tech/business while expanding my entrepreneurial ventures
 
 
 ### Socials
@@ -31,15 +45,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 <p align="left"> <a href="https://www.github.com/Mohamaaaddd1" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/mohamad-abdelrahman-10aba7253/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://www.facebook.com/mohamad.abdelrahman.37" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" /> </picture> </a></p>
 <a href="https://www.github.com/Mohamaaaddd1" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/github/followers/Mohamaaaddd1?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/Mohamaaaddd1"><img src="https://github-readme-stats.vercel.app/api?username=Mohamaaaddd1&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Mohamaaaddd1's GitHub stats" /></a>
-
-<a href="http://www.github.com/Mohamaaaddd1"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohamaaaddd1&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/Mohamaaaddd1" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamaaaddd1&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
 <b>Top Repositories</b>
 
