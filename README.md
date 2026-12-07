@@ -25,13 +25,13 @@ I’m transitioning from a background in biology and research into the world of 
 
 * 👥  I'm looking to collaborate on interesting projects
   
-* 📈 Current Projects
+* 📈 Featured Projects
 
-  * SQL + Tableau dashboard for US medical healtchare insurance KPIs
+  * [Property Management Financial Operations & Compliance Analytics](https://github.com/Mohamaaaddd1/Property-Management-Financial-Operations-Dashboard) – SQL, Python, and Tableau workflow for budget variance, AR aging, invoice exceptions, work order backlog, and compliance review (real NYC property data plus synthetic operations data)
 
-  * Deeper dive into data exploration and visualization techniques in Pandas, NumPy, Matplotlib, Seaborn
+  * [US Medical Healthcare Cost Drivers](https://github.com/Mohamaaaddd1/Healthcare-Cost-Drivers-SQL-Tableau-Kaggle-data-) – MySQL analysis and Tableau dashboard of what drives individual insurance costs
 
-  * Exploring real-world applications of analytics in business decision-making
+  * [Population Health Outcomes Intervention Optimization](https://github.com/Mohamaaaddd1/Population-Health-Outcomes-Intervention-Optimization-Python-Case-Study) – Python regression, clustering, and what-if scenario modeling on life expectancy and GDP
 
 ### 🎯 Goals
 * Build end-to-end analytics projects that solve real business problems
